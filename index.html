@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo-1.png.jpeg" class="logo">
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>Web Designer</p>
+                <h1>Hi, I'm<span> Akonaho</span> <br>Ramudzuli From <br>Thohoyandou</h1>
+            </div>
+        </div>
+</div>
+<!-- ------------about----------- -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/user.png.jpeg">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I'm a web developer and a 2nd year Computer Science student passionate about turning ideas into functional, user-friendly websites. I love the mix of logic and creativity in web development, from wireframing and choosing color schemes to writing clean HTML/CSS that brings designs to life. I blend coding skills with UI/UX principles to build clean layouts, intuitive interfaces, and experiences that actually makr sense to users. I'm always learning new ways to make the web faster, clearer, and better. Let's build something great together.</p>
+            
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>UI/UX</span><br>Designing Web/App interfaces</li>
+                        <li><span>Web Development</span><br>Web app Development</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2025</span><br>Team leader and Hacker at 4th annual LVH event</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>Current</span><br>UI/UX Design Training at BrightLearn</li>
+                        <li><span>2025 - Current</span><br>Bsc in Computer Science and Mathematics at Univen</li>
+                    </ul>
+                </div>
+        </div>
+    </div>
+</div>
+<!-- ---------services----------- -->
+ <div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fas fa-code"></i>
+                <h2>Web Design</h2>
+                <p>Your website is often your first impression. I help you make it count. I take your business goals, brand personality, and target audience, then translate them into a website that drives action. This isn't just making it look nice, but structuring pages so visitors know where to go, what to read, and what to do next.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fas fa-crop-alt"></i>
+                <h2>UI/UX Design</h2>
+                <p>Good design isn't just how it looks, it's how it works. I craft digital experiences that feel effortless. Through user research, wireframing, and prototyping, I identify friction points and solve them before they cost you users. These are interfaces that are intuitive to navigate, interactions that make sense, and flows that keep people engaged instead of frustrated.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fab fa-app-store"></i>
+                <h2>App Design</h2>
+                <p>I design mobile and web apps that people actually enjoy opening. From the first tap to the final task, every screen is built around real user behaivour. I focus on clarity, speed and thumb friendly layouts so your app feels natural on iOS,Andriod, or web. No bloated features or confusing menus, just clean interfaces that help users get things done.</p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+ </div>
+<section class="projects-section" id="projects">
+    <h2>My Projects</h2>
+    <div class="projects-grid">
+        
+        <div class="project-card">
+            <img src="images/login.png.jpeg" alt="Login Form">
+            <h3>Login Form</h3>
+            <p>Login Form using HTML, CSS, and JavaScript.</p>
+            <a href="https://koni-1122.github.io/LoginForm/" target="_blank" class="project-btn">View Project</a>
+        </div>
+
+        
+        <div class="project-card">
+            <img src="images/vac.png.jpeg" alt="Booking App">
+            <h3>Vacation Booking</h3>
+            <p>Vacation booking web built with HTML, CSS, and JavaScript.</p>
+            <a href="https://koni-1122.github.io/project_1/" target="_blank" class="project-btn">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+
+ <!-- --------contact------- -->
+  <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p>aramudzuli16@gmail.com</p>
+                
+            </div>
+            <div class="contact-right"></div>
+            <form>
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"></span>
+        </div>
+    </div>
+
+  </div>
+
+
+<script>
+    const message = document.getElementById("msg")
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+</script>
+
+</body>
+</html>
